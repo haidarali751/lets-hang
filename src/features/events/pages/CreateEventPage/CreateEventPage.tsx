@@ -18,7 +18,7 @@ export const CreateEventPage = () => {
     const [isPickerOpen, setIsPickerOpen] = useState(false);
     const [isSubmitting, setIsSubmitting] = useState(false);
     const [isSavingDraft, setIsSavingDraft] = useState(false);
-    const [appBackground, setAppBackground] = useState('linear-gradient(135deg, #1f1c2c 0%, #928dab 100%)');
+    const [, setAppBackground] = useState('linear-gradient(135deg, #1f1c2c 0%, #928dab 100%)');
     const [currentEventId, setCurrentEventId] = useState<string | null>(eventId || null);
     const [draftLink, setDraftLink] = useState<string | null>(null);
     const [saveMessage, setSaveMessage] = useState<string | null>(null);
