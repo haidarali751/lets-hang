@@ -1,0 +1,49 @@
+.panel {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: auto;
+    /* Push to bottom if in flex container */
+}
+
+.content {
+    position: relative;
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.centerContent {
+    text-align: center;
+    z-index: 2;
+}
+
+.title {
+    font-size: 20px;
+    font-weight: 600;
+    color: white;
+    line-height: 1.4;
+}
+
+.floatingIcon {
+    position: absolute;
+    font-size: 24px;
+    color: rgba(255, 255, 255, 0.3);
+    transform: rotate(-15deg);
+}
+
+.customizeBtn {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.customizeBtn:hover {
+    background: rgba(255, 255, 255, 0.25);
+}

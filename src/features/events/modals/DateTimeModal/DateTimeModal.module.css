@@ -1,0 +1,11 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.description {
+    font-size: 14px;
+    color: var(--color-text-muted);
+    margin: 0;
+}

@@ -1,0 +1,118 @@
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.headerInput {
+    margin-bottom: 8px;
+}
+
+.titleInput {
+    width: 100%;
+    background: transparent;
+    border: none;
+    font-size: 48px;
+    font-weight: 700;
+    color: white;
+    outline: none;
+    padding: 0;
+}
+
+.titleInput::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.phoneInputContainer {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-md);
+    padding: 4px;
+}
+
+.arrowBtn {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.divider {
+    height: 1px;
+    background: rgba(255, 255, 255, 0.1);
+    width: 100%;
+}
+
+.descriptionContainer {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-lg);
+    padding: 16px;
+}
+
+.textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 16px;
+    resize: none;
+    outline: none;
+    font-family: inherit;
+}
+
+.textarea::placeholder {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.actionButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.actionBtn {
+    border-radius: 20px;
+    font-size: 14px;
+    padding: 8px 16px;
+}
+
+.showMore {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    cursor: pointer;
+    margin-left: auto;
+}
+
+.showMore:hover {
+    color: var(--color-text-main);
+    text-decoration: underline;
+}
+
+.clickableInput {
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.clickableInput:hover {
+    opacity: 0.8;
+}

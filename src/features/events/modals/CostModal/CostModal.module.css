@@ -1,0 +1,45 @@
+.content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.description {
+    font-size: 14px;
+    color: var(--color-text-muted);
+    margin: 0;
+}
+
+.toggleContainer {
+    display: flex;
+    align-items: center;
+}
+
+.toggleLabel {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+}
+
+.checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: var(--color-primary);
+}
+
+.inputContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.hint {
+    font-size: 13px;
+    color: var(--color-text-muted);
+    margin: 0;
+    opacity: 0.8;
+}

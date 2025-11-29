@@ -1,0 +1,282 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    padding: var(--spacing-lg);
+    max-width: 1440px;
+    margin: 0 auto;
+    /* Background will be set via inline styles */
+    transition: background 0.3s ease;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-md) 0;
+    margin-bottom: var(--spacing-xl);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav {
+    display: flex;
+    gap: var(--spacing-lg);
+}
+
+.navLink {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.2s;
+}
+
+.navLink:hover {
+    color: var(--color-text-main);
+}
+
+.signInBtn {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 20px;
+    border-radius: 20px;
+    color: white;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.signInBtn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.mainContent {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    flex: 1;
+}
+
+.leftPanel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    position: sticky;
+    top: 24px;
+}
+
+.backgroundControl {
+    margin-top: 24px;
+    width: 100%;
+    position: relative;
+}
+
+.changeBgBtn {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+    backdrop-filter: blur(10px);
+    height: 56px;
+    border-radius: var(--radius-lg);
+    transition: all 0.2s;
+}
+
+.changeBgBtn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateY(-1px);
+}
+
+.rightPanel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.goLiveBtn {
+    flex: 1;
+    height: 64px;
+    font-size: 18px;
+    background: linear-gradient(135deg, #4a1a3a 0%, #6d28d9 100%);
+    /* Deep purple gradient */
+    box-shadow: 0 8px 24px rgba(109, 40, 217, 0.3);
+}
+
+.goLiveBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 32px rgba(109, 40, 217, 0.4);
+}
+
+/* Action Buttons Container */
+.actionButtons {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+}
+
+@media (max-width: 1024px) {
+    .mainContent {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-xl);
+    }
+}
+
+.saveStatus {
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    font-size: 14px;
+}
+
+.saving {
+    color: #fbbf24;
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+.saved {
+    color: #10b981;
+}
+
+.error {
+    color: #ef4444;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+/* Draft Section Styles */
+.draftSection {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.saveDraftBtn {
+    flex: 1;
+    background: rgba(99, 102, 241, 0.2);
+    border: 1px solid rgba(99, 102, 241, 0.4);
+    backdrop-filter: blur(10px);
+    height: 64px;
+    border-radius: var(--radius-lg);
+    transition: all 0.2s;
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.saveDraftBtn:hover:not(:disabled) {
+    background: rgba(99, 102, 241, 0.3);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
+}
+
+.saveDraftBtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.saveMessage {
+    padding: 12px 16px;
+    border-radius: var(--radius-md);
+    background: rgba(16, 185, 129, 0.2);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    color: #10b981;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500;
+    animation: slideIn 0.3s ease;
+    margin-top: 12px;
+}
+
+.draftLinkContainer {
+    padding: 16px;
+    border-radius: var(--radius-lg);
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 12px;
+}
+
+.draftLinkLabel {
+    margin: 0 0 8px 0;
+    font-size: 12px;
+    color: rgba(0, 0, 0, 0.6);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-weight: 600;
+}
+
+.draftLinkBox {
+    display: flex;
+    gap: 8px;
+}
+
+.draftLinkInput {
+    flex: 1;
+    padding: 10px 12px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    color: #333;
+    font-size: 13px;
+    font-family: monospace;
+    outline: none;
+}
+
+.draftLinkInput:focus {
+    border-color: rgba(99, 102, 241, 0.6);
+    background: rgba(255, 255, 255, 1);
+}
+
+.copyBtn {
+    padding: 10px 20px;
+    background: rgba(99, 102, 241, 0.8);
+    border: 1px solid rgba(99, 102, 241, 1);
+    border-radius: 8px;
+    color: white;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.copyBtn:hover {
+    background: rgba(99, 102, 241, 1);
+    transform: translateY(-1px);
+}
+
+.copyBtn:active {
+    transform: translateY(0);
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,72 @@
+.card {
+    width: 100%;
+    aspect-ratio: 1;
+    background: white;
+    border-radius: 32px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.imageContainer {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.placeholder {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, #e0c3fc 0%, #8ec5fc 100%);
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.2) 100%);
+    padding: 20px;
+}
+
+.title {
+    font-size: 80px;
+    font-weight: 900;
+    color: white;
+    text-transform: uppercase;
+    text-align: center;
+    line-height: 0.9;
+    text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    font-family: 'Oswald', sans-serif;
+    /* We might need to import this font */
+    word-break: break-word;
+}
+
+.editBtn {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(4px);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.editBtn:hover {
+    background: rgba(0, 0, 0, 0.6);
+    transform: scale(1.05);
+}
