@@ -277,7 +277,7 @@ export const CreateEventPage = () => {
                             disabled={!canSaveDraft() || isSavingDraft}
                             className={styles.saveDraftBtn}
                         >
-                            {isSavingDraft ? '💾 Saving...' : '💾 Save Draft'}
+                            {isSavingDraft ? 'Saving...' : 'Save Draft'}
                         </Button>
                         <Button
                             variant="primary"

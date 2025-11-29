@@ -24,7 +24,7 @@ export const BackgroundPicker: React.FC<BackgroundPickerProps> = ({ onSelect, is
 
     return (
         <div className={styles.popover}>
-            <div className={styles.overlay} onClick={onClose} />
+            {/* <div className={styles.overlay} onClick={onClose} /> */}
             <div className={styles.content}>
                 <h3 className={styles.title}>Choose App Background</h3>
                 <label className={styles.uploadArea}>
