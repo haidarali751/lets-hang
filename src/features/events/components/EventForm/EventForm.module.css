@@ -31,7 +31,7 @@
 }
 
 .phoneInputContainer {
-    background: rgba(255, 255, 255, 0.1);
+    background: #2525258C;
     border-radius: var(--radius-md);
     padding: 4px;
 }
@@ -43,12 +43,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255, 255, 255, 0.2);
+    background: #2525258C;
     border-radius: 50%;
 }
 
 .card {
-    background: rgba(255, 255, 255, 0.05);
+    background: #2525258C;
     border-radius: var(--radius-lg);
     padding: 24px;
     display: flex;
@@ -58,12 +58,12 @@
 
 .divider {
     height: 1px;
-    background: rgba(255, 255, 255, 0.1);
+    background: #2525258C;
     width: 100%;
 }
 
 .descriptionContainer {
-    background: rgba(255, 255, 255, 0.05);
+    background: #2525258C;
     border-radius: var(--radius-lg);
     padding: 16px;
 }

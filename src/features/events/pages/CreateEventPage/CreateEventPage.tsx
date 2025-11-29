@@ -196,7 +196,7 @@ export const CreateEventPage = () => {
     };
 
     return (
-        <div className={styles.container} style={{ background: appBackground }}>
+        <div className={styles.container}>
             <header className={styles.header}>
                 <div className={styles.logo}>let's hang</div>
                 <nav className={styles.nav}>

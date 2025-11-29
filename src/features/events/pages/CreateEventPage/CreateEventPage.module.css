@@ -1,16 +1,14 @@
 .container {
-    min-height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     padding: var(--spacing-lg);
     max-width: 1440px;
     margin: 0 auto;
+    backdrop-filter: blur(10px);
     /* Background will be set via inline styles */
     transition: background 0.3s ease;
-    background-size: cover !important;
-    background-position: center !important;
-    background-repeat: no-repeat !important;
-    background-attachment: fixed !important;
 }
 
 .header {
@@ -62,6 +60,9 @@
     grid-template-columns: 1fr 1fr;
     gap: 64px;
     flex: 1;
+    overflow-y: auto;
+    padding-right: 8px;
+    /* Avoid scrollbar covering content */
 }
 
 .leftPanel {
@@ -70,6 +71,7 @@
     gap: var(--spacing-lg);
     position: sticky;
     top: 24px;
+    align-self: start;
 }
 
 .backgroundControl {
@@ -79,7 +81,7 @@
 }
 
 .changeBgBtn {
-    background: rgba(255, 255, 255, 0.1);
+    background: #2525258C;
     border: 1px solid rgba(255, 255, 255, 0.2);
     color: white;
     backdrop-filter: blur(10px);
@@ -278,5 +280,11 @@
     to {
         opacity: 1;
         transform: translateY(0);
+    }
+}
+
+@media (max-width: 992px) {
+    .leftPanel {
+        position: unset;
     }
 }
